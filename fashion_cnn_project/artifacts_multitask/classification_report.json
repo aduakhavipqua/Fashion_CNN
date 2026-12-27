@@ -1,0 +1,1238 @@
+{
+  "backbone": "mobilenet_v3_small",
+  "img_size": 128,
+  "best_epoch": 10,
+  "num_test_samples": 6230,
+  "test_weighted_loss": 2.8858,
+  "avg_test_accuracy": 0.7505,
+  "is_subset": false,
+  "tasks": {
+    "articleType": {
+      "display_name": "Loại trang phục",
+      "num_classes": 74,
+      "accuracy": 0.8368,
+      "macro_precision": 0.7517,
+      "macro_recall": 0.7058,
+      "macro_f1": 0.711,
+      "weighted_f1": 0.8311,
+      "per_class": [
+        {
+          "id": 0,
+          "label": "Accessory Gift Set",
+          "precision": 0.875,
+          "recall": 1.0,
+          "f1_score": 0.9333,
+          "support": 14
+        },
+        {
+          "id": 1,
+          "label": "Backpacks",
+          "precision": 0.934,
+          "recall": 0.9083,
+          "f1_score": 0.9209,
+          "support": 109
+        },
+        {
+          "id": 2,
+          "label": "Bangle",
+          "precision": 0.8,
+          "recall": 0.6154,
+          "f1_score": 0.6957,
+          "support": 13
+        },
+        {
+          "id": 3,
+          "label": "Bath Robe",
+          "precision": 1.0,
+          "recall": 0.3333,
+          "f1_score": 0.5,
+          "support": 3
+        },
+        {
+          "id": 4,
+          "label": "Belts",
+          "precision": 0.9839,
+          "recall": 1.0,
+          "f1_score": 0.9919,
+          "support": 122
+        },
+        {
+          "id": 5,
+          "label": "Boxers",
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1_score": 0.8571,
+          "support": 8
+        },
+        {
+          "id": 6,
+          "label": "Bra",
+          "precision": 0.971,
+          "recall": 0.971,
+          "f1_score": 0.971,
+          "support": 69
+        },
+        {
+          "id": 7,
+          "label": "Bracelet",
+          "precision": 0.6364,
+          "recall": 0.7,
+          "f1_score": 0.6667,
+          "support": 10
+        },
+        {
+          "id": 8,
+          "label": "Briefs",
+          "precision": 0.9841,
+          "recall": 0.9764,
+          "f1_score": 0.9802,
+          "support": 127
+        },
+        {
+          "id": 9,
+          "label": "Camisoles",
+          "precision": 0.6667,
+          "recall": 0.3333,
+          "f1_score": 0.4444,
+          "support": 6
+        },
+        {
+          "id": 10,
+          "label": "Capris",
+          "precision": 0.6452,
+          "recall": 0.7692,
+          "f1_score": 0.7018,
+          "support": 26
+        },
+        {
+          "id": 11,
+          "label": "Caps",
+          "precision": 0.9512,
+          "recall": 0.907,
+          "f1_score": 0.9286,
+          "support": 43
+        },
+        {
+          "id": 12,
+          "label": "Casual Shoes",
+          "precision": 0.8074,
+          "recall": 0.7183,
+          "f1_score": 0.7602,
+          "support": 426
+        },
+        {
+          "id": 13,
+          "label": "Churidar",
+          "precision": 0.5714,
+          "recall": 1.0,
+          "f1_score": 0.7273,
+          "support": 4
+        },
+        {
+          "id": 14,
+          "label": "Clutches",
+          "precision": 0.8621,
+          "recall": 0.5682,
+          "f1_score": 0.6849,
+          "support": 44
+        },
+        {
+          "id": 15,
+          "label": "Cufflinks",
+          "precision": 0.8824,
+          "recall": 0.9375,
+          "f1_score": 0.9091,
+          "support": 16
+        },
+        {
+          "id": 16,
+          "label": "Dresses",
+          "precision": 0.5846,
+          "recall": 0.5429,
+          "f1_score": 0.563,
+          "support": 70
+        },
+        {
+          "id": 17,
+          "label": "Duffel Bag",
+          "precision": 0.625,
+          "recall": 0.3846,
+          "f1_score": 0.4762,
+          "support": 13
+        },
+        {
+          "id": 18,
+          "label": "Dupatta",
+          "precision": 0.8824,
+          "recall": 0.8824,
+          "f1_score": 0.8824,
+          "support": 17
+        },
+        {
+          "id": 19,
+          "label": "Earrings",
+          "precision": 0.9524,
+          "recall": 0.9524,
+          "f1_score": 0.9524,
+          "support": 63
+        },
+        {
+          "id": 20,
+          "label": "Flats",
+          "precision": 0.5294,
+          "recall": 0.12,
+          "f1_score": 0.1957,
+          "support": 75
+        },
+        {
+          "id": 21,
+          "label": "Flip Flops",
+          "precision": 0.8231,
+          "recall": 0.8832,
+          "f1_score": 0.8521,
+          "support": 137
+        },
+        {
+          "id": 22,
+          "label": "Formal Shoes",
+          "precision": 0.7545,
+          "recall": 0.8646,
+          "f1_score": 0.8058,
+          "support": 96
+        },
+        {
+          "id": 23,
+          "label": "Gloves",
+          "precision": 0.6667,
+          "recall": 0.6667,
+          "f1_score": 0.6667,
+          "support": 3
+        },
+        {
+          "id": 24,
+          "label": "Handbags",
+          "precision": 0.8918,
+          "recall": 0.9087,
+          "f1_score": 0.9002,
+          "support": 263
+        },
+        {
+          "id": 25,
+          "label": "Heels",
+          "precision": 0.6911,
+          "recall": 0.8586,
+          "f1_score": 0.7658,
+          "support": 198
+        },
+        {
+          "id": 26,
+          "label": "Innerwear Vests",
+          "precision": 0.7368,
+          "recall": 0.7778,
+          "f1_score": 0.7568,
+          "support": 36
+        },
+        {
+          "id": 27,
+          "label": "Jackets",
+          "precision": 0.5897,
+          "recall": 0.6053,
+          "f1_score": 0.5974,
+          "support": 38
+        },
+        {
+          "id": 28,
+          "label": "Jeans",
+          "precision": 0.8298,
+          "recall": 0.8571,
+          "f1_score": 0.8432,
+          "support": 91
+        },
+        {
+          "id": 29,
+          "label": "Jeggings",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 5
+        },
+        {
+          "id": 30,
+          "label": "Jewellery Set",
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1_score": 0.9333,
+          "support": 8
+        },
+        {
+          "id": 31,
+          "label": "Kurta Sets",
+          "precision": 0.8125,
+          "recall": 0.9286,
+          "f1_score": 0.8667,
+          "support": 14
+        },
+        {
+          "id": 32,
+          "label": "Kurtas",
+          "precision": 0.7605,
+          "recall": 0.917,
+          "f1_score": 0.8314,
+          "support": 277
+        },
+        {
+          "id": 33,
+          "label": "Kurtis",
+          "precision": 0.5333,
+          "recall": 0.2286,
+          "f1_score": 0.32,
+          "support": 35
+        },
+        {
+          "id": 34,
+          "label": "Laptop Bag",
+          "precision": 0.8,
+          "recall": 0.6667,
+          "f1_score": 0.7273,
+          "support": 12
+        },
+        {
+          "id": 35,
+          "label": "Leggings",
+          "precision": 0.6667,
+          "recall": 0.6923,
+          "f1_score": 0.6792,
+          "support": 26
+        },
+        {
+          "id": 36,
+          "label": "Lounge Pants",
+          "precision": 0.75,
+          "recall": 0.3333,
+          "f1_score": 0.4615,
+          "support": 9
+        },
+        {
+          "id": 37,
+          "label": "Lounge Shorts",
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1_score": 0.3333,
+          "support": 5
+        },
+        {
+          "id": 38,
+          "label": "Messenger Bag",
+          "precision": 0.1667,
+          "recall": 0.1667,
+          "f1_score": 0.1667,
+          "support": 6
+        },
+        {
+          "id": 39,
+          "label": "Mobile Pouch",
+          "precision": 0.6,
+          "recall": 0.4286,
+          "f1_score": 0.5,
+          "support": 7
+        },
+        {
+          "id": 40,
+          "label": "Mufflers",
+          "precision": 0.3333,
+          "recall": 0.4,
+          "f1_score": 0.3636,
+          "support": 5
+        },
+        {
+          "id": 41,
+          "label": "Necklace and Chains",
+          "precision": 0.84,
+          "recall": 0.875,
+          "f1_score": 0.8571,
+          "support": 24
+        },
+        {
+          "id": 42,
+          "label": "Night suits",
+          "precision": 0.7895,
+          "recall": 0.7143,
+          "f1_score": 0.75,
+          "support": 21
+        },
+        {
+          "id": 43,
+          "label": "Nightdress",
+          "precision": 0.52,
+          "recall": 0.4643,
+          "f1_score": 0.4906,
+          "support": 28
+        },
+        {
+          "id": 44,
+          "label": "Patiala",
+          "precision": 0.7143,
+          "recall": 1.0,
+          "f1_score": 0.8333,
+          "support": 5
+        },
+        {
+          "id": 45,
+          "label": "Pendant",
+          "precision": 0.8148,
+          "recall": 0.8462,
+          "f1_score": 0.8302,
+          "support": 26
+        },
+        {
+          "id": 46,
+          "label": "Ring",
+          "precision": 0.9333,
+          "recall": 0.8235,
+          "f1_score": 0.875,
+          "support": 17
+        },
+        {
+          "id": 47,
+          "label": "Salwar",
+          "precision": 1.0,
+          "recall": 0.4,
+          "f1_score": 0.5714,
+          "support": 5
+        },
+        {
+          "id": 48,
+          "label": "Sandals",
+          "precision": 0.8136,
+          "recall": 0.7111,
+          "f1_score": 0.7589,
+          "support": 135
+        },
+        {
+          "id": 49,
+          "label": "Sarees",
+          "precision": 1.0,
+          "recall": 0.9375,
+          "f1_score": 0.9677,
+          "support": 64
+        },
+        {
+          "id": 50,
+          "label": "Scarves",
+          "precision": 0.7,
+          "recall": 0.4118,
+          "f1_score": 0.5185,
+          "support": 17
+        },
+        {
+          "id": 51,
+          "label": "Shirts",
+          "precision": 0.9426,
+          "recall": 0.9172,
+          "f1_score": 0.9297,
+          "support": 483
+        },
+        {
+          "id": 52,
+          "label": "Shoe Accessories",
+          "precision": 0.5,
+          "recall": 0.3333,
+          "f1_score": 0.4,
+          "support": 3
+        },
+        {
+          "id": 53,
+          "label": "Shorts",
+          "precision": 0.8481,
+          "recall": 0.8171,
+          "f1_score": 0.8323,
+          "support": 82
+        },
+        {
+          "id": 54,
+          "label": "Skirts",
+          "precision": 0.5263,
+          "recall": 0.5263,
+          "f1_score": 0.5263,
+          "support": 19
+        },
+        {
+          "id": 55,
+          "label": "Socks",
+          "precision": 0.9615,
+          "recall": 0.9709,
+          "f1_score": 0.9662,
+          "support": 103
+        },
+        {
+          "id": 56,
+          "label": "Sports Sandals",
+          "precision": 0.3333,
+          "recall": 0.1,
+          "f1_score": 0.1538,
+          "support": 10
+        },
+        {
+          "id": 57,
+          "label": "Sports Shoes",
+          "precision": 0.72,
+          "recall": 0.8344,
+          "f1_score": 0.773,
+          "support": 302
+        },
+        {
+          "id": 58,
+          "label": "Stockings",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 4
+        },
+        {
+          "id": 59,
+          "label": "Stoles",
+          "precision": 0.6,
+          "recall": 0.6923,
+          "f1_score": 0.6429,
+          "support": 13
+        },
+        {
+          "id": 60,
+          "label": "Sunglasses",
+          "precision": 0.9816,
+          "recall": 0.9938,
+          "f1_score": 0.9877,
+          "support": 161
+        },
+        {
+          "id": 61,
+          "label": "Suspenders",
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0,
+          "support": 6
+        },
+        {
+          "id": 62,
+          "label": "Sweaters",
+          "precision": 0.5106,
+          "recall": 0.5714,
+          "f1_score": 0.5393,
+          "support": 42
+        },
+        {
+          "id": 63,
+          "label": "Sweatshirts",
+          "precision": 0.4769,
+          "recall": 0.7209,
+          "f1_score": 0.5741,
+          "support": 43
+        },
+        {
+          "id": 64,
+          "label": "Ties",
+          "precision": 0.9744,
+          "recall": 1.0,
+          "f1_score": 0.987,
+          "support": 38
+        },
+        {
+          "id": 65,
+          "label": "Tops",
+          "precision": 0.5769,
+          "recall": 0.7386,
+          "f1_score": 0.6478,
+          "support": 264
+        },
+        {
+          "id": 66,
+          "label": "Track Pants",
+          "precision": 0.6415,
+          "recall": 0.7391,
+          "f1_score": 0.6869,
+          "support": 46
+        },
+        {
+          "id": 67,
+          "label": "Tracksuits",
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1_score": 0.75,
+          "support": 4
+        },
+        {
+          "id": 68,
+          "label": "Trousers",
+          "precision": 0.8961,
+          "recall": 0.8625,
+          "f1_score": 0.879,
+          "support": 80
+        },
+        {
+          "id": 69,
+          "label": "Trunk",
+          "precision": 0.913,
+          "recall": 1.0,
+          "f1_score": 0.9545,
+          "support": 21
+        },
+        {
+          "id": 70,
+          "label": "Tshirts",
+          "precision": 0.9261,
+          "recall": 0.8745,
+          "f1_score": 0.8996,
+          "support": 1060
+        },
+        {
+          "id": 71,
+          "label": "Tunics",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 34
+        },
+        {
+          "id": 72,
+          "label": "Wallets",
+          "precision": 0.8679,
+          "recall": 0.9857,
+          "f1_score": 0.9231,
+          "support": 140
+        },
+        {
+          "id": 73,
+          "label": "Watches",
+          "precision": 1.0,
+          "recall": 0.9895,
+          "f1_score": 0.9947,
+          "support": 381
+        }
+      ],
+      "top_confused_pairs": [
+        {
+          "true_label": "Tshirts",
+          "pred_label": "Tops",
+          "count": 84
+        },
+        {
+          "true_label": "Casual Shoes",
+          "pred_label": "Sports Shoes",
+          "count": 83
+        },
+        {
+          "true_label": "Flats",
+          "pred_label": "Heels",
+          "count": 54
+        },
+        {
+          "true_label": "Sports Shoes",
+          "pred_label": "Casual Shoes",
+          "count": 46
+        },
+        {
+          "true_label": "Tops",
+          "pred_label": "Tshirts",
+          "count": 41
+        },
+        {
+          "true_label": "Casual Shoes",
+          "pred_label": "Formal Shoes",
+          "count": 22
+        },
+        {
+          "true_label": "Dresses",
+          "pred_label": "Kurtas",
+          "count": 21
+        },
+        {
+          "true_label": "Tunics",
+          "pred_label": "Kurtas",
+          "count": 18
+        },
+        {
+          "true_label": "Kurtis",
+          "pred_label": "Kurtas",
+          "count": 18
+        },
+        {
+          "true_label": "Shirts",
+          "pred_label": "Tshirts",
+          "count": 15
+        }
+      ],
+      "cm_path": "confusion_matrix_articleType.png"
+    },
+    "baseColour": {
+      "display_name": "Màu sắc chủ đạo",
+      "num_classes": 39,
+      "accuracy": 0.6284,
+      "macro_precision": 0.3775,
+      "macro_recall": 0.2758,
+      "macro_f1": 0.2899,
+      "weighted_f1": 0.5982,
+      "per_class": [
+        {
+          "id": 0,
+          "label": "Beige",
+          "precision": 0.4444,
+          "recall": 0.3604,
+          "f1_score": 0.398,
+          "support": 111
+        },
+        {
+          "id": 1,
+          "label": "Black",
+          "precision": 0.6874,
+          "recall": 0.8633,
+          "f1_score": 0.7654,
+          "support": 1434
+        },
+        {
+          "id": 2,
+          "label": "Blue",
+          "precision": 0.6547,
+          "recall": 0.6909,
+          "f1_score": 0.6723,
+          "support": 689
+        },
+        {
+          "id": 3,
+          "label": "Bronze",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 12
+        },
+        {
+          "id": 4,
+          "label": "Brown",
+          "precision": 0.6057,
+          "recall": 0.6772,
+          "f1_score": 0.6394,
+          "support": 474
+        },
+        {
+          "id": 5,
+          "label": "Burgundy",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 7
+        },
+        {
+          "id": 6,
+          "label": "Charcoal",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 28
+        },
+        {
+          "id": 7,
+          "label": "Coffee Brown",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 1
+        },
+        {
+          "id": 8,
+          "label": "Copper",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 8
+        },
+        {
+          "id": 9,
+          "label": "Cream",
+          "precision": 0.125,
+          "recall": 0.0345,
+          "f1_score": 0.0541,
+          "support": 58
+        },
+        {
+          "id": 10,
+          "label": "Gold",
+          "precision": 0.5326,
+          "recall": 0.6282,
+          "f1_score": 0.5765,
+          "support": 78
+        },
+        {
+          "id": 11,
+          "label": "Green",
+          "precision": 0.6567,
+          "recall": 0.6417,
+          "f1_score": 0.6491,
+          "support": 307
+        },
+        {
+          "id": 12,
+          "label": "Grey",
+          "precision": 0.4968,
+          "recall": 0.4046,
+          "f1_score": 0.446,
+          "support": 388
+        },
+        {
+          "id": 13,
+          "label": "Grey Melange",
+          "precision": 0.1429,
+          "recall": 0.0455,
+          "f1_score": 0.069,
+          "support": 22
+        },
+        {
+          "id": 14,
+          "label": "Khaki",
+          "precision": 0.5,
+          "recall": 0.1364,
+          "f1_score": 0.2143,
+          "support": 22
+        },
+        {
+          "id": 15,
+          "label": "Lavender",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 18
+        },
+        {
+          "id": 16,
+          "label": "Magenta",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 20
+        },
+        {
+          "id": 17,
+          "label": "Maroon",
+          "precision": 0.2857,
+          "recall": 0.0732,
+          "f1_score": 0.1165,
+          "support": 82
+        },
+        {
+          "id": 18,
+          "label": "Metallic",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 3
+        },
+        {
+          "id": 19,
+          "label": "Multi",
+          "precision": 0.4737,
+          "recall": 0.3214,
+          "f1_score": 0.383,
+          "support": 56
+        },
+        {
+          "id": 20,
+          "label": "Mustard",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 15
+        },
+        {
+          "id": 21,
+          "label": "Navy Blue",
+          "precision": 0.625,
+          "recall": 0.2209,
+          "f1_score": 0.3264,
+          "support": 249
+        },
+        {
+          "id": 22,
+          "label": "Off White",
+          "precision": 0.5,
+          "recall": 0.0741,
+          "f1_score": 0.129,
+          "support": 27
+        },
+        {
+          "id": 23,
+          "label": "Olive",
+          "precision": 0.5,
+          "recall": 0.1296,
+          "f1_score": 0.2059,
+          "support": 54
+        },
+        {
+          "id": 24,
+          "label": "Orange",
+          "precision": 0.6545,
+          "recall": 0.4675,
+          "f1_score": 0.5455,
+          "support": 77
+        },
+        {
+          "id": 25,
+          "label": "Peach",
+          "precision": 0.6,
+          "recall": 0.1034,
+          "f1_score": 0.1765,
+          "support": 29
+        },
+        {
+          "id": 26,
+          "label": "Pink",
+          "precision": 0.5804,
+          "recall": 0.7186,
+          "f1_score": 0.6422,
+          "support": 231
+        },
+        {
+          "id": 27,
+          "label": "Purple",
+          "precision": 0.5618,
+          "recall": 0.4237,
+          "f1_score": 0.4831,
+          "support": 236
+        },
+        {
+          "id": 28,
+          "label": "Red",
+          "precision": 0.6199,
+          "recall": 0.7099,
+          "f1_score": 0.6619,
+          "support": 324
+        },
+        {
+          "id": 29,
+          "label": "Rust",
+          "precision": 1.0,
+          "recall": 0.1667,
+          "f1_score": 0.2857,
+          "support": 6
+        },
+        {
+          "id": 30,
+          "label": "Sea Green",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 1
+        },
+        {
+          "id": 31,
+          "label": "Silver",
+          "precision": 0.6421,
+          "recall": 0.3987,
+          "f1_score": 0.4919,
+          "support": 153
+        },
+        {
+          "id": 32,
+          "label": "Skin",
+          "precision": 0.4286,
+          "recall": 0.6,
+          "f1_score": 0.5,
+          "support": 5
+        },
+        {
+          "id": 33,
+          "label": "Steel",
+          "precision": 0.6316,
+          "recall": 0.2449,
+          "f1_score": 0.3529,
+          "support": 49
+        },
+        {
+          "id": 34,
+          "label": "Tan",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 19
+        },
+        {
+          "id": 35,
+          "label": "Teal",
+          "precision": 0.5,
+          "recall": 0.0714,
+          "f1_score": 0.125,
+          "support": 14
+        },
+        {
+          "id": 36,
+          "label": "Turquoise Blue",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 9
+        },
+        {
+          "id": 37,
+          "label": "White",
+          "precision": 0.6265,
+          "recall": 0.807,
+          "f1_score": 0.7054,
+          "support": 798
+        },
+        {
+          "id": 38,
+          "label": "Yellow",
+          "precision": 0.6466,
+          "recall": 0.7414,
+          "f1_score": 0.6908,
+          "support": 116
+        }
+      ],
+      "top_confused_pairs": [
+        {
+          "true_label": "Navy Blue",
+          "pred_label": "Black",
+          "count": 111
+        },
+        {
+          "true_label": "Grey",
+          "pred_label": "Black",
+          "count": 99
+        },
+        {
+          "true_label": "Brown",
+          "pred_label": "Black",
+          "count": 81
+        },
+        {
+          "true_label": "Blue",
+          "pred_label": "Black",
+          "count": 70
+        },
+        {
+          "true_label": "Grey",
+          "pred_label": "White",
+          "count": 60
+        },
+        {
+          "true_label": "Silver",
+          "pred_label": "White",
+          "count": 59
+        },
+        {
+          "true_label": "Navy Blue",
+          "pred_label": "Blue",
+          "count": 57
+        },
+        {
+          "true_label": "Purple",
+          "pred_label": "Black",
+          "count": 48
+        },
+        {
+          "true_label": "Blue",
+          "pred_label": "White",
+          "count": 46
+        },
+        {
+          "true_label": "Black",
+          "pred_label": "Brown",
+          "count": 40
+        }
+      ],
+      "cm_path": "confusion_matrix_baseColour.png"
+    },
+    "gender": {
+      "display_name": "Giới tính / Đối tượng",
+      "num_classes": 5,
+      "accuracy": 0.8796,
+      "macro_precision": 0.7432,
+      "macro_recall": 0.6698,
+      "macro_f1": 0.6984,
+      "weighted_f1": 0.875,
+      "per_class": [
+        {
+          "id": 0,
+          "label": "Boys",
+          "precision": 0.6944,
+          "recall": 0.6356,
+          "f1_score": 0.6637,
+          "support": 118
+        },
+        {
+          "id": 1,
+          "label": "Girls",
+          "precision": 0.5783,
+          "recall": 0.5053,
+          "f1_score": 0.5393,
+          "support": 95
+        },
+        {
+          "id": 2,
+          "label": "Men",
+          "precision": 0.8936,
+          "recall": 0.9305,
+          "f1_score": 0.9117,
+          "support": 3222
+        },
+        {
+          "id": 3,
+          "label": "Unisex",
+          "precision": 0.6564,
+          "recall": 0.3821,
+          "f1_score": 0.4831,
+          "support": 280
+        },
+        {
+          "id": 4,
+          "label": "Women",
+          "precision": 0.8933,
+          "recall": 0.8954,
+          "f1_score": 0.8944,
+          "support": 2515
+        }
+      ],
+      "top_confused_pairs": [
+        {
+          "true_label": "Women",
+          "pred_label": "Men",
+          "count": 220
+        },
+        {
+          "true_label": "Men",
+          "pred_label": "Women",
+          "count": 173
+        },
+        {
+          "true_label": "Unisex",
+          "pred_label": "Men",
+          "count": 110
+        },
+        {
+          "true_label": "Unisex",
+          "pred_label": "Women",
+          "count": 55
+        },
+        {
+          "true_label": "Girls",
+          "pred_label": "Women",
+          "count": 30
+        },
+        {
+          "true_label": "Men",
+          "pred_label": "Unisex",
+          "count": 29
+        },
+        {
+          "true_label": "Women",
+          "pred_label": "Girls",
+          "count": 21
+        },
+        {
+          "true_label": "Women",
+          "pred_label": "Unisex",
+          "count": 20
+        },
+        {
+          "true_label": "Boys",
+          "pred_label": "Men",
+          "count": 19
+        },
+        {
+          "true_label": "Men",
+          "pred_label": "Boys",
+          "count": 18
+        }
+      ],
+      "cm_path": "confusion_matrix_gender.png"
+    },
+    "season": {
+      "display_name": "Mùa phù hợp",
+      "num_classes": 4,
+      "accuracy": 0.6571,
+      "macro_precision": 0.4928,
+      "macro_recall": 0.4869,
+      "macro_f1": 0.4888,
+      "weighted_f1": 0.6504,
+      "per_class": [
+        {
+          "id": 0,
+          "label": "Fall",
+          "precision": 0.5967,
+          "recall": 0.5237,
+          "f1_score": 0.5579,
+          "support": 1749
+        },
+        {
+          "id": 1,
+          "label": "Spring",
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0,
+          "support": 77
+        },
+        {
+          "id": 2,
+          "label": "Summer",
+          "precision": 0.6653,
+          "recall": 0.7351,
+          "f1_score": 0.6985,
+          "support": 3126
+        },
+        {
+          "id": 3,
+          "label": "Winter",
+          "precision": 0.7091,
+          "recall": 0.6886,
+          "f1_score": 0.6987,
+          "support": 1278
+        }
+      ],
+      "top_confused_pairs": [
+        {
+          "true_label": "Fall",
+          "pred_label": "Summer",
+          "count": 759
+        },
+        {
+          "true_label": "Summer",
+          "pred_label": "Fall",
+          "count": 549
+        },
+        {
+          "true_label": "Winter",
+          "pred_label": "Summer",
+          "count": 344
+        },
+        {
+          "true_label": "Summer",
+          "pred_label": "Winter",
+          "count": 279
+        },
+        {
+          "true_label": "Fall",
+          "pred_label": "Winter",
+          "count": 74
+        },
+        {
+          "true_label": "Winter",
+          "pred_label": "Fall",
+          "count": 54
+        },
+        {
+          "true_label": "Spring",
+          "pred_label": "Summer",
+          "count": 53
+        },
+        {
+          "true_label": "Spring",
+          "pred_label": "Fall",
+          "count": 16
+        },
+        {
+          "true_label": "Spring",
+          "pred_label": "Winter",
+          "count": 8
+        }
+      ],
+      "cm_path": "confusion_matrix_season.png"
+    }
+  }
+}
